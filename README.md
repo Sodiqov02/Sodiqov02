@@ -1,28 +1,22 @@
-### 🚀 Akobir Sodiqov | Frontend Developer | Future Full Stack
+# Akobir Sodiqov
 
-👋 Привет! Я занимаюсь **Frontend-разработкой** и изучаю **Full Stack**.  
-💡 Интересуюсь технологиями, веб-разработкой и японской культурой.  
-📌 Работаю с **HTML, CSS, JavaScript, React, GitHub, API**.  
+I build responsive websites and work on Telegram bots for small businesses in Uzbekistan. My recent projects cover two sides of restaurant ordering, from a page that explains the service to a menu customers can use on their phones.
 
-🔗 **Свяжитесь со мной:**  
-- 💼 [LinkedIn](https://www.linkedin.com/in/akobir-sodiqov-560a6a258)  
-- 💻 [GitHub](https://github.com/Sodiqov02)  
-- 📱 [Telegram](https://t.me/web_dev_002)  
-- 📷 [Instagram](https://www.instagram.com/hacker_ronin/)  
+## Selected work
 
-⚡ **Стек технологий:**  
-![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)  
-![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)  
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)  
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)  
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)  
+| Project | What to try |
+| --- | --- |
+| [CoffeeStyle](https://sodiqov02.github.io/coffeestyle-figma-landing/) · [Source](https://github.com/Sodiqov02/coffeestyle-figma-landing) | Resize the page to see how a Figma layout adapts its product grid, navigation and footer to smaller screens. |
+| [QadamUp](https://qadamup.uz/) · [Source](https://github.com/Sodiqov02/qadam-saas-landing) | Switch between Uzbek, Russian and English on a landing page for café and restaurant owners. |
+| [Restaurant menu demo](https://sodiqov02.github.io/qadam_demo/) | Browse dishes, change quantities and check the cart total in a static storefront. |
 
-💡 "Учись, твори, достигай. Код — это искусство, а ты его создатель."  
+## Telegram bots
 
+I worked on a football academy bot that helps coaches record attendance and staff track monthly payments. The client repository and student records are private.
 
-📊 **Most Used Languages:**  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sodiqov02&layout=compact&theme=radical)
+## Tools
 
+- **Web** · HTML, CSS, JavaScript and Figma
+- **Backend projects** · Python, aiogram, FastAPI, SQLite and PostgreSQL
 
-📊 **GitHub Stats:**  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sodiqov02&show_icons=true&theme=radical)
+I use AI-assisted development tools and check the results against real user workflows.
